@@ -1,0 +1,191 @@
+{
+  "resume_type": "AI & ML",
+  "personal_info": {
+    "name": "Hrishi Patil",
+    "phone": "9049565857",
+    "email": "hrishi.patil.dev@gmail.com",
+    "linkedin": "linkedin.com/in/linkedinhrishi",
+    "github": "github.com/Hrishi-524",
+    "location": "Mumbai, India"
+  },
+  "education": [
+    {
+      "institution": "University of Mumbai",
+      "degree": "Bachelor of Engineering (B.E.) in Computer Engineering",
+      "cgpa": "9.5 / 10",
+      "location": "Mumbai, India",
+      "duration": "2023 – 2027"
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "Tata Tele Business Services",
+      "role": "Winter Intern",
+      "location": "Navi Mumbai, India",
+      "duration": "Dec 2025 – Jan 2026",
+      "responsibilities": [
+        "Worked with Docker and Kubernetes, building container images and deploying services while gaining hands-on experience with cloud-native infrastructure and production Linux systems",
+        "Onboarded 500+ enterprise devices onto Zabbix, automated monitoring/reporting workflows with VBA, MySQL and PostgreSQL, and reduced manual reporting effort by 40%"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vein Visualization System",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "U-Net",
+        "OpenCV",
+        "Raspberry Pi"
+      ],
+      "duration": "2025 – Present",
+      "description": [
+        "Developed a real-time U-Net semantic segmentation pipeline that classifies hand-image pixels as vein/non-vein, using infrared imaging from a Raspberry Pi NoIR camera for vein visualization",
+        "Built an edge image-processing pipeline combining CLAHE, bilateral filtering, adaptive thresholding, and morphological operations to enhance and visualize vein structures under IR illumination",
+        "Extended the system toward vein identification and labeling for medical education; research work presented at the RUMI International Conference, with the project winning 1st Place at the Mumbai University-level Avishkar Research Convention (500+ teams)"
+      ]
+    },
+    {
+      "name": "DeepOrbit",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "links": {
+        "live_demo": "Live Demo",
+        "github": "GitHub"
+      },
+      "duration": "Mar 2026",
+      "description": [
+        "Built a multi-model deep learning pipeline comparing Bidirectional LSTM, 4-head Transformer, and Probabilistic LSTM architectures to predict GPS satellite positioning errors 12 hours ahead from 7-day GNSS telemetry sampled at 15-minute intervals",
+        "Achieved 0.12m MAE and 0.14m RMSE on MEO satellites; used RobustScaler for ±45m GEO outliers, Huber loss, dropout, and early stopping for stable training and regularization",
+        "Engineered domain-aware lag, rolling-window, and cyclical time features, with 15-minute resampling and interpolation to enforce uniform time grids across satellite types"
+      ]
+    },
+    {
+      "name": "CampusQ",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "ChromaDB",
+        "Sentence Transformers",
+        "Groq"
+      ],
+      "links": {
+        "github": "GitHub"
+      },
+      "duration": "Dec 2025",
+      "description": [
+        "Built a Retrieval-Augmented Generation (RAG) assistant over college documents using Sentence Transformers for semantic embeddings and ChromaDB for vector retrieval",
+        "Implemented a FastAPI backend with Groq/local LLM inference, contextual retrieval, streamed responses, and optional MongoDB conversation history, with a React frontend"
+      ]
+    },
+    {
+      "name": "CertJS",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "BullMQ",
+        "Docker",
+        "Sharp"
+      ],
+      "links": {
+        "github": "GitHub",
+        "demo": "Demo"
+      },
+      "duration": "Mar 2026 – Aug 2026",
+      "description": [
+        "Architected a Developer first certificate generation and automation platform with cryptographic verification, built around a monorepo design and an asynchronous BullMQ pipeline that decouples request handling from bulk rendering and batch finalization",
+        "Benchmarked certificate batch processing at 20 certificates/sec throughput (DB fetch, cache retrieval, ZIP archival) using a custom stage-level profiler",
+        "Containerized API and worker as multi-stage Docker images using Turborepo pruning and orchestrated API, worker, and Redis with Docker Compose for reproducible GCP deployment"
+      ]
+    }
+  ],
+  "technical_skills": {
+    "Languages": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "AI/ML": [
+      "PyTorch",
+      "TensorFlow",
+      "Scikit-learn",
+      "Deep Learning",
+      "Transformers",
+      "LSTM",
+      "U-Net",
+      "RAG",
+      "Machine Learning",
+      "Feature Engineering",
+      "Time Series Forecasting"
+    ],
+    "Data": [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "ChromaDB"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Redis",
+      "BullMQ",
+      "WebSockets (Socket.IO)"
+    ],
+    "Cloud & DevOps": [
+      "Docker",
+      "Kubernetes",
+      "AWS (EC2, S3)",
+      "GCP",
+      "Linux",
+      "Nginx",
+      "Git",
+      "CI/CD"
+    ],
+    "Core CS": [
+      "Data Structures & Algorithms",
+      "OOP",
+      "Operating Systems",
+      "DBMS",
+      "Computer Networks"
+    ]
+  },
+  "honors_and_achievements": [
+    {
+      "name": "Avishkar Research Convention",
+      "achievement": "1st Place",
+      "details": "Mumbai University Level, 500+ teams",
+      "date": "Dec 2025"
+    },
+    {
+      "name": "InCubate 2025",
+      "achievement": "Top 10",
+      "details": "National Level MedTech Hackathon, JIPMER & IIT Bombay",
+      "date": "Sep 2025"
+    },
+    {
+      "name": "Tech-A-Thon 25 Hackathon",
+      "achievement": "1st Place",
+      "details": "as Team Leader",
+      "date": "Apr 2025"
+    },
+    {
+      "name": "Prakalp 4.0 Hackathon",
+      "achievement": "3rd Place",
+      "details": "as Team Leader",
+      "date": "Apr 2026"
+    }
+  ]
+}

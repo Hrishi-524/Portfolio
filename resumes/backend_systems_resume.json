@@ -1,0 +1,197 @@
+{
+  "personal_info": {
+    "name": "Hrishi Patil",
+    "phone": "9049565857",
+    "email": "hrishi.patil.dev@gmail.com",
+    "linkedin": "linkedin.com/in/linkedinhrishi",
+    "github": "github.com/Hrishi-524",
+    "location": "Mumbai, India"
+  },
+  "education": [
+    {
+      "institution": "University of Mumbai",
+      "degree": "Bachelor of Engineering (B.E.) in Computer Engineering",
+      "cgpa": "9.5 / 10",
+      "location": "Mumbai, India",
+      "duration": "2023 – 2027"
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "Tata Tele Business Services",
+      "role": "Winter Intern",
+      "location": "Navi Mumbai, India",
+      "duration": "Dec 2025 – Jan 2026",
+      "responsibilities": [
+        "Worked with Docker and Kubernetes, building container images and working with Kubernetes deployments and services while learning container orchestration and cloud-native infrastructure practices",
+        "Used SQL to query networking databases and extract operational data for zabbix automation, reporting workflows, and downstream analysis/model-training use cases",
+        "Onboarded 500+ enterprise client devices onto zabbix, configuring monitoring and alerts across telecom infrastructure and automating data/reporting workflows using VBA, MySQL, and PostgreSQL, reducing manual reporting effort by 40%"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CertJS",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "BullMQ",
+        "Drizzle ORM",
+        "Docker",
+        "Sharp"
+      ],
+      "links": {
+        "github": "https://github.com/Hrishi-524/certjs",
+        "demo": "https://certjs.hrishi-developer.in"
+      },
+      "duration": "Mar 2026 – Aug 2026",
+      "description": [
+        "Architected a Developer first certificate generation and automation platform with cryptographic verification, built around a monorepo design and an asynchronous BullMQ pipeline that decouples request handling from bulk rendering and batch finalization",
+        "Replaced chatty CRUD based placeholder editing where dynamic add/move/delete operations caused excessive backend calls with a Snapshot-diffing model, reconciling full editor state as a single atomic transaction",
+        "Engineered a multi-stage worker pipeline for concurrent certificate rendering and ZIP archive generation to AWS S3, using Promise-based template deduplication and in-memory caching to eliminate redundant network calls",
+        "Benchmarked certificate batch processing at 20 certificates/sec throughput (DB fetch, cache retrieval, ZIP archival) using a custom stage-level profiler",
+        "Containerized CertJS’s API and asynchronous worker as multi-stage Docker images using Turborepo pruning, and orchestrated API, worker, and Redis with Docker Compose for reproducible local and GCP deployment"
+      ]
+    },
+    {
+      "name": "Track2Go",
+      "technologies": [
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "AWS S3",
+        "Redis",
+        "MongoDB"
+      ],
+      "links": {
+        "github": "https://github.com/Hrishi-524/Track2Go",
+        "demo": "https://track2go.hrishi-developer.in"
+      },
+      "duration": "Jan 2026 – Mar 2026",
+      "description": [
+        "Designed and built a Distributed version control system(VCS) from scratch implementing repository browsing, commit history, issue tracking, and a custom CLI supporting init, add, commit, push for local repository management",
+        "Engineered a hash-based object storage and commit-chaining system that serializes file diffs, computes content hashes, and persists snapshots to AWS S3 mirroring core VCS internals without relying on Git libraries",
+        "Architected a production-grade infrastructure on EC2 and Caddy (reverse proxy, auto TLS), MongoDB for repository metadata, Redis for JWT blacklisting, and Vercel-deployed Next.js frontend with syntax-highlighted file browsing"
+      ]
+    },
+    {
+      "name": "QuizBurst",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "React.js",
+        "MongoDB",
+        "Socket.IO"
+      ],
+      "links": {
+        "github": "https://github.com/Hrishi-524/Track2Go",
+        "demo": "https://quizburst.hrishi-developer.in"
+      },
+      "duration": "Aug 2025 – Sep 2025",
+      "description": [
+        "Built a Real time multiplayer quiz platform on a Socket.IO event-driven architecture with live scoring, leaderboards, and sub-100ms update propagation across concurrent sessions",
+        "Implemented room-based WebSocket session management with graceful disconnect handling, player state reconciliation, and host-controlled game flow for reliable competitive gameplay"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "Vein Visualization using Near-Infrared Imaging for Enhanced Venipuncture Guidance",
+      "year": 2025,
+      "details": [
+        "Presented at the RUMI International Conference and accepted into the RUMI Help Yourself Foundation conference proceedings."
+      ]
+    }
+  ],
+  "technical_skills": {
+    "Languages": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT",
+      "WebSockets (Socket.IO)",
+      "Redis",
+      "BullMQ"
+    ],
+    "Frontend": [
+      "React.js",
+      "Next.js",
+      "Redux",
+      "HTML",
+      "CSS"
+    ],
+    "Databases": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL"
+    ],
+    "DevOps & Infrastructure": [
+      "Docker",
+      "Kubernetes",
+      "AWS (EC2, S3)",
+      "GCP",
+      "Linux",
+      "Nginx",
+      "Git",
+      "CI/CD Pipelines"
+    ],
+    "Core CS": [
+      "Data Structures & Algorithms",
+      "OOP",
+      "Operating Systems",
+      "DBMS",
+      "Computer Networks"
+    ]
+  },
+  "honors_and_achievements": [
+    {
+      "name": "Avishkar Research Convention",
+      "achievement": "1st Place",
+      "details": "Mumbai University Level, 500+ teams",
+      "date": "Dec 2025"
+    },
+    {
+      "name": "InCubate 2025",
+      "achievement": "Top 10",
+      "details": "National Level MedTech Hackathon (JIPMER and IIT Bombay)",
+      "date": "Sep 2025"
+    },
+    {
+      "name": "Tech-A-Thon 25 Hackathon",
+      "achievement": "1st Place",
+      "details": "as Team Leader",
+      "date": "Apr 2025"
+    },
+    {
+      "name": "Prakalp 3.0 Hackathon",
+      "achievement": "3rd Place",
+      "details": "as Team Leader",
+      "date": "Apr 2025"
+    },
+    {
+      "name": "Prakalp 4.0 Hackathon",
+      "achievement": "3rd Place",
+      "details": "as Team Leader",
+      "date": "Apr 2026"
+    },
+    {
+      "name": "RizviTank Ideathon",
+      "achievement": "2nd Place",
+      "date": "Oct 2025"
+    },
+    {
+      "name": "VNPS 2026",
+      "achievement": "1st Place",
+      "details": "as Team Leader",
+      "date": "Apr 2026"
+    }
+  ]
+}
